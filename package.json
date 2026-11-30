@@ -60,7 +60,7 @@
     "commander": "15.1.0",
     "cssnano": "9.9.0",
     "eslint": "10.16.0",
-    "eslint-plugin-vue": "10.12.1",
+    "eslint-plugin-vue": "10.13.0",
     "postcss": "8.5.34",
     "postcss-cli": "12.0.0",
     "postcss-custom-media": "12.0.4",
