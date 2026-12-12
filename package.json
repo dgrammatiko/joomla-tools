@@ -58,7 +58,7 @@
     "autoprefixer": "10.7.1",
     "chokidar": "6.0.1",
     "commander": "15.1.0",
-    "cssnano": "9.9.0",
+    "cssnano": "10.1.1",
     "eslint": "10.17.0",
     "eslint-plugin-vue": "10.13.0",
     "postcss": "8.5.35",
